@@ -1,0 +1,11 @@
+ZeroTouch
+Copyright 2026 Mehmet Furkan Yelkaya
+
+ZeroTouch source code is licensed under the Apache License, Version 2.0.
+https://github.com/ReisFurkaen/zerotouch
+
+Third-party software and models retain their own licenses and notices.
+MediaPipe Hand Landmarker and Pose Landmarker models are provided by Google.
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+See THIRD_PARTY_NOTICES in the installer distribution for packaged dependencies.
